@@ -283,7 +283,7 @@ ABOUT = f"""
 </div></section>
 <section class="band"><div class="wrap split">
   <div><p class="lead">Dean Carnegie was eight years old when he saw the 1953 movie <em>Houdini</em>. He has been chasing the impossible ever since.</p>
-  <p>He learned the art of escape from Steve &ldquo;Mr. Escape&rdquo; Baker, and is one of only two performers allowed to perform Baker's Tug of War Rope Escape. He was also mentored by Cesareo Pelaez of the Le Grand David Spectacular Magic Company in Massachusetts.</p>
+  <p>He was coached in the art of escape from Steve &ldquo;Mr. Escape&rdquo; Baker, and is one of only two performers allowed to perform Baker's Tug of War Rope Escape. He also considers Denny Haney of the Denny &amp; Lee Magic Studio and Cesareo Pelaez of the Le Grand David Spectacular Magic Company as his illusion mentors.</p>
   <p>In thirty years on stage he has given more than eight thousand shows. He has performed for three U.S. Presidents, stood on the TEDx stage, hosted a television documentary in France, and escaped from a steel straitjacket at The National Theatre in Washington, D.C.</p>
   <p>For five years he performed in and co-ran The Underground Magic Theater, a fifty seat venue where the audience sat just a few feet from the magic. That is still where he loves to work: close enough for you to see everything, and still not believe it.</p>
   <p>Now based in Nashville, he made the front page of The Tennessean in October 2026 and was a guest on NewsChannel 5's Talk of the Town. ASTONIFY is his newest evening of mysteries, surreal stories and surprises.</p></div>
