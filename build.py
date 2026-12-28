@@ -253,7 +253,7 @@ SHOW = f"""
     <p class="lead">Mystifying illusions, sleight of hand and wild feats of mind reading, performed close up for a small audience who become part of the evening.</p>
     <p>Some routines the whole room does together. Others need a guest or two to step forward. Nobody is pushed into anything, and everybody ends up closer to the magic than they expected.</p>
     <h2>Surreal stories</h2>
-    <p>Between the mysteries are surreal stories from the history of conjuring, told by a master historian of magic. Audiences have told us they did not expect a history lesson, and came away smarter as well as amazed.</p>
+    <p>Between the mysteries are surreal stories from the history of conjuring, told by a master historian of magic. Meet outrageous showmen, bitter rivals and daredevils who risked everything for applause. Expect big laughs, a few gasps, and surprises you will never see coming.</p>
     <h2>Not a show for children</h2>
     <p>Astonify is designed for ages sixteen and up. It is a sophisticated 75 minutes of marvels and mysteries for adult minded people.</p>
   </div><div><img class="photo" src="../img/blueglass.jpg" alt="Dean Carnegie holding a shard of blue glass in front of his face" width="1199" height="1500"></div></div></section>
