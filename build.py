@@ -221,7 +221,7 @@ HOME = f"""
   </div>
   <div class="hero-photo"><img src="img/blueglass.jpg" alt="Dean Carnegie holding a shard of blue glass in front of his face" width="1199" height="1500"></div>
 </div></section>
-<section class="facts"><div class="wrap facts-in"><div><strong>65 seats</strong><span>Every guest is close to the magic</span></div><div><strong>75 minutes</strong><span>Dinner before, drinks after</span></div><div><strong>Made for adults</strong><span>A date night or a night out with friends</span></div></div></section>
+<section class="facts"><div class="wrap facts-in"><div><strong>65 seats</strong><span>Every guest is close to the magic</span></div><div><strong>75 minutes</strong></div><div><strong>Made for adults</strong><span>A date night or a night out with friends</span></div></div></section>
 <section class="band"><div class="wrap split"><div><h2>Experience the Magic, Don&rsquo;t Just Watch!</h2>
 <p>Stage magic, sleight of hand and mental mysteries, all in one evening and all in one intimate room. There are no bad seats and no giant screens. There is only you, the magician, and something that cannot be happening.</p>
 <p>Some mysteries take hold of the whole room at once. Others need a guest or two to step forward. Either way, you will be closer to the magic than you have ever been.</p>
