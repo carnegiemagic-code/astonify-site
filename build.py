@@ -251,7 +251,8 @@ SHOW = f"""
   <h1>An interactive theater experience</h1>
 </div></section>
 <section class="band"><div class="wrap split"><div>
-    <p class="lead">Mystifying illusions, sleight of hand and wild feats of mind reading, performed close up for a small audience who become part of the evening.</p>
+    <p class="lead">The Astonify Show is a theatrical magic show designed for a small, intimate audience.</p>
+    <p>Expect mystifying illusions, sleight of hand and wild feats of mind reading, all performed close up, with the audience as part of the evening.</p>
     <p>Some routines the whole room does together. Others need a guest or two to step forward. Nobody is pushed into anything, and everybody ends up closer to the magic than they expected.</p>
     <h2>Surreal stories</h2>
     <p>Between the mysteries are surreal stories from the history of conjuring, told by a master historian of magic. Meet outrageous showmen, bitter rivals and daredevils who risked everything for applause. Expect big laughs, a few gasps, and surprises you will never see coming.</p>
