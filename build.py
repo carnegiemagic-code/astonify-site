@@ -231,8 +231,9 @@ HOME = f"""
 {reviews_block()}
 <section class="band"><div class="wrap narrow">
   <h2 class="center">About Dean Carnegie</h2>
-  <p>Dean Carnegie is an illusionist, escape artist and magic historian with 30 years on stage and more than 8,000 shows. He has performed for three U.S. Presidents and given a TEDx talk. In October 2026 The Tennessean put his story on its front page, and he was a guest on NewsChannel 5's Talk of the Town.</p>
-<p>For five years he performed in and co-ran the Underground Magic Theater, a 50-seat venue in Sterling, Virginia. He hosts The Magic Detective Podcast and The Houdini Podcast.</p>
+  <p>Dean Carnegie was eight years old when he saw the 1953 movie <em>Houdini</em>, and he has been chasing the impossible ever since. The Nashville illusionist and escape artist has spent 30 years on stage and given more than 8,000 shows.</p>
+  <p>He has performed for three U.S. Presidents, given a TEDx talk, hosted a television documentary in France, and escaped from a steel straitjacket at The National Theatre in Washington, D.C. For five years he performed in and co-ran the Underground Magic Theater, a 50-seat venue where the audience sat just a few feet from the magic.</p>
+  <p>In October 2026 The Tennessean put his story on its front page, and he was a guest on NewsChannel 5's Talk of the Town. He also hosts The Magic Detective Podcast and The Houdini Podcast.</p>
   <p class="center"><a href="about/">More about Dean Carnegie &rarr;</a></p>
 </div></section>
 {cta("")}
@@ -281,8 +282,11 @@ ABOUT = f"""
   <h1>Dean Carnegie, The Artist of Mystery</h1>
 </div></section>
 <section class="band"><div class="wrap split">
-  <div><p class="lead">Dean Carnegie is a full time illusionist, escape artist and creator of theatrical mysteries, based in Nashville, Tennessee.</p>
-  <p>In thirty years as a working performer he has given more than eight thousand shows. In October 2026 The Tennessean put his story on its front page, and he was a guest on NewsChannel 5's Talk of the Town.</p></div>
+  <div><p class="lead">Dean Carnegie was eight years old when he saw the 1953 movie <em>Houdini</em>. He has been chasing the impossible ever since.</p>
+  <p>He learned the art of escape from Steve &ldquo;Mr. Escape&rdquo; Baker, and is one of only two performers allowed to perform Baker's Tug of War Rope Escape. He was also mentored by Cesareo Pelaez of the Le Grand David Spectacular Magic Company in Massachusetts.</p>
+  <p>In thirty years on stage he has given more than eight thousand shows. He has performed for three U.S. Presidents, stood on the TEDx stage, hosted a television documentary in France, and escaped from a steel straitjacket at The National Theatre in Washington, D.C.</p>
+  <p>For five years he performed in and co-ran The Underground Magic Theater, a fifty seat venue where the audience sat just a few feet from the magic. That is still where he loves to work: close enough for you to see everything, and still not believe it.</p>
+  <p>Now based in Nashville, he made the front page of The Tennessean in October 2026 and was a guest on NewsChannel 5's Talk of the Town. ASTONIFY is his newest evening of mysteries, surreal stories and surprises.</p></div>
   <div><img class="photo" src="../img/tedx.jpg" alt="Dean Carnegie on the TEDx stage"></div>
 </div></section>
 <section class="band dark"><div class="wrap narrow">
