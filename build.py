@@ -28,14 +28,14 @@ SCHEMA = """<script type="application/ld+json">
    "publisher": {"@id": "https://carnegiemagic.com/#dean"}},
   {"@type": "Person", "@id": "https://carnegiemagic.com/#dean", "name": "Dean Carnegie",
    "alternateName": "Carnegie, The Artist of Mystery", "jobTitle": "Illusionist and magic historian",
-   "url": "https://carnegiemagic.com/", "image": "https://astonify.com/img/blueglass.jpg",
+   "url": "https://carnegiemagic.com/", "image": "https://astonify.com/img/tedx.jpg",
    "homeLocation": {"@type": "City", "name": "Nashville, Tennessee"},
    "sameAs": ["https://carnegiemagic.com/", "https://themagicdetective.com/", "https://magicdetectivepodcast.com/",
               "https://art.carnegiemagic.com/", "https://www.youtube.com/@ArtistofMystery"]},
   {"@type": "Service", "@id": "https://astonify.com/#show", "name": "The Astonify Show",
    "alternateName": "Astonify", "serviceType": "Interactive magic and mind reading show",
    "description": "An interactive theater experience of magic, sleight of hand and mind reading, created and performed by Nashville illusionist Dean Carnegie for an intimate room of adults (ages 16 and up). Available all year for hotels, venues, clubs and private events.",
-   "url": "https://astonify.com/", "image": "https://astonify.com/img/og.jpg",
+   "url": "https://astonify.com/", "image": "https://astonify.com/img/og2026.jpg",
    "provider": {"@id": "https://carnegiemagic.com/#dean"},
    "areaServed": [{"@type": "City", "name": "Nashville, Tennessee"}, {"@type": "State", "name": "Tennessee"}, {"@type": "Country", "name": "United States"}],
    "audience": {"@type": "PeopleAudience", "suggestedMinAge": 16},
@@ -144,7 +144,7 @@ def page(slug, title, description, body, extra_head="", body_end=""):
 <link rel="icon" href="{root}img/icon.jpg">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
-<meta property="og:image" content="{SITE}img/og.jpg">
+<meta property="og:image" content="{SITE}img/og2026.jpg">
 <meta property="og:url" content="{SITE}{slug}">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -152,7 +152,7 @@ def page(slug, title, description, body, extra_head="", body_end=""):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{root}style.css">
+<link rel="stylesheet" href="{root}style.css?v=1228b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -211,6 +211,7 @@ def cta(root, text="Bring Astonify to your hotel, venue or private event."):
 # ---------------------------------------------------------------- pages
 
 HOME = f"""
+<div class="banner"><img src="img/astonify2026.jpg" alt="Carnegie the Illusionist. Astonify: Where Mysteries Abound" width="2000" height="1314"></div>
 <section class="hero"><div class="wrap hero-in">
   <div class="hero-text">
     <h1>An evening of magic, mystery, and the miraculous!</h1>
@@ -219,7 +220,6 @@ HOME = f"""
     <div class="btns"><a class="btn" href="book/">Bring the show to your venue</a>
     <a class="btn ghost" href="the-show/">About the show</a></div>
   </div>
-  <div class="hero-photo"><img src="img/blueglass.jpg" alt="Dean Carnegie holding a shard of blue glass in front of his face" width="1199" height="1500"></div>
 </div></section>
 <section class="facts"><div class="wrap facts-in"><div><strong>65 seats</strong><span>Every guest is close to the magic</span></div><div><strong>75 minutes</strong></div><div><strong>Made for adults</strong><span>A date night or a night out with friends</span></div></div></section>
 <section class="band"><div class="wrap split"><div><h2>Experience the Magic, Don&rsquo;t Just Watch!</h2>
