@@ -232,7 +232,7 @@ HOME = f"""
 <section class="band"><div class="wrap narrow">
   <h2 class="center">About Dean Carnegie</h2>
   <p>Dean Carnegie was eight years old when he saw the 1953 movie <em>Houdini</em>, and he has been chasing the impossible ever since. The Nashville illusionist and escape artist has spent 30 years on stage and given more than 8,000 shows.</p>
-  <p>He has performed for three U.S. Presidents, given a TEDx talk, hosted a television documentary in France, and escaped from a steel straitjacket at The National Theatre in Washington, D.C. For five years he performed in and co-ran the Underground Magic Theater, a 50-seat venue where the audience sat just a few feet from the magic.</p>
+  <p>He has performed for three U.S. Presidents, given a TEDx talk, been the only on-screen expert in a French television documentary on Houdini, and escaped from a steel straitjacket at The National Theatre in Washington, D.C. For five years he performed in and co-ran the Underground Magic Theater, a 50-seat venue where the audience sat just a few feet from the magic.</p>
   <p>In October 2026 The Tennessean put his story on its front page, and he was a guest on NewsChannel 5's Talk of the Town. He also hosts The Magic Detective Podcast and The Houdini Podcast.</p>
   <p class="center"><a href="about/">More about Dean Carnegie &rarr;</a></p>
 </div></section>
@@ -285,7 +285,7 @@ ABOUT = f"""
 <section class="band"><div class="wrap split">
   <div><p class="lead">Dean Carnegie was eight years old when he saw the 1953 movie <em>Houdini</em>. He has been chasing the impossible ever since.</p>
   <p>He was coached in the art of escape by Steve &ldquo;Mr. Escape&rdquo; Baker, and is one of only two performers authorized to perform Baker's Tug of War Rope Escape. He also considers Denny Haney of the Denny &amp; Lee Magic Studio and Cesareo Pelaez of the Le Grand David Spectacular Magic Company as his illusion mentors.</p>
-  <p>In thirty years on stage he has given more than eight thousand shows. He has performed for three U.S. Presidents, stood on the TEDx stage, hosted a television documentary in France, and escaped from a steel straitjacket at The National Theatre in Washington, D.C.</p>
+  <p>In thirty years on stage he has given more than eight thousand shows. He has performed for three U.S. Presidents, stood on the TEDx stage, been the only on-screen expert in a French television documentary on Houdini, and escaped from a steel straitjacket at The National Theatre in Washington, D.C.</p>
   <p>For five years he performed in and co-ran The Underground Magic Theater, a fifty seat venue where the audience sat just a few feet from the magic. That is still where he loves to work: close enough for you to see everything, and still not believe it.</p>
   <p>Now based in Nashville, he made the front page of The Tennessean in October 2026 and was a guest on NewsChannel 5's Talk of the Town. ASTONIFY is his newest evening of mysteries, surreal stories and surprises.</p></div>
   <div><img class="photo" src="../img/tedx.jpg" alt="Dean Carnegie on the TEDx stage"></div>
@@ -296,7 +296,7 @@ ABOUT = f"""
     <li>Performed for three U.S. Presidents.</li>
     <li>Appeared at The National Theatre in Washington, D.C., in its Helen Hayes Gallery.</li>
     <li>Spoke on the TEDx stage: <em>A Magician's Best Trick: Reality</em>.</li>
-    <li>Hosted a French television documentary on Houdini for Arte.</li>
+    <li>The only on-screen expert in Arte&rsquo;s French television documentary on Houdini.</li>
     <li>Performed in and co-ran a fifty seat venue, The Underground Magic Theater, for five years.</li>
   </ul>
 </div></section>
@@ -379,8 +379,8 @@ LLMS = f"""# The Astonify Show
 > 75 minutes. Available all year to hotels, venues, clubs and private hosts.
 
 - Performer: Dean Carnegie, "The Artist of Mystery". Thirty years as a full time performer, more than eight thousand
-  shows, performed for three U.S. Presidents, a TEDx speaker, host of a French television documentary on Houdini for
-  Arte. Writes The Magic Detective and hosts The Magic Detective Podcast and The Houdini Podcast.
+  shows, performed for three U.S. Presidents, a TEDx speaker, the only on-screen expert in Arte's French television documentary on
+  Houdini. Writes The Magic Detective and hosts The Magic Detective Podcast and The Houdini Podcast.
 - Booking: {SITE}book/ or {PHONE}, {EMAIL}
 
 ## Pages
